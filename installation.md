@@ -19,7 +19,7 @@ services:
   DTGBOTMENU:
     container_name: DTGBOTMENU
     restart: on-failure
-    image: DTGBOTMENU:latest
+    image: jvdzande/dtgbotmenu:latest
     environment:
       - TZ=Europe/Amsterdam                                            # Timezone setting
       - DomoticzURL=http://dtgbot:domoticz@domoticz-host:8080          # your domoticz url
