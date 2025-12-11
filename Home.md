@@ -62,7 +62,7 @@ The whole setup in now converted to run in a Docker container and a Web-frontend
 ## DTGBOTMENU links
 Docker image: https://hub.docker.com/r/jvdzande/DTGBOTMENU  
 Github: https://github.com/jvanderzande/DTGBOTMENU4docker  
-Domoticz Forum:
+Domoticz Forum: https://forum.domoticz.com/viewtopic.php?t=44188
 
 In case you want to buy me a nice dram of peaty Whisky: :smile:  
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.me/jvdzande)
