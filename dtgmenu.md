@@ -1,6 +1,6 @@
-# Telegram Bot - DTGMenu Functionality
+# dtgbotmenu Functionality
 
-## This is what DTGMenu does to make its menu structure:
+## This is what dtgbotmenu does to make its menu structure:
 
 1. Read all ***DTGMenu_Static_submenus*** from the Configuration. Default **Misc** button with functions.
 2. Read all Rooms from Domoticz and make the **Rooms Menu**.
