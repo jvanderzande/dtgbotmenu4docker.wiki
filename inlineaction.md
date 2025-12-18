@@ -5,7 +5,7 @@ Example for a dimmer: (see below for the details)
 <img src= "images/inline1.png" alt="Inline" style="border: 2px solid grey;">  
 <img src= "images/inline2.png" alt="Inline" style="border: 2px solid grey;">
 
-You can send your own Telegram messages that contain an inline_keyboard and then use DTGBOTMENU4Docker.  
+You can send your own Telegram messages that contain an inline_keyboard and let DTGBOTMENU4Docker process the selection.  
 This allows you to have an event in domoticz or nodered to send an Telegram messages so you can select what you want to do when the event occurs.
 The selected option is processed by dtgbotmenu4docker.
 
